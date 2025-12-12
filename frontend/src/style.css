@@ -1,0 +1,62 @@
+
+
+/* ------------------------------------------ */
+/*  Estilos Globais - Ticket Dourado          */
+/* ------------------------------------------ */
+@import "tailwindcss";
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background-color: #f8f8f8;
+  color: #222;
+  line-height: 1.5;
+}
+
+/* Container padrão */
+.container {
+  width: 90%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* —————————————————————— */
+/*  NÃO sobrescrever header/footer — Tailwind controla!   */
+/* —————————————————————— */
+
+/* Cards dos ingressos */
+.ticket-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  transition: 0.2s;
+}
+
+.ticket-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Botão padrão (não interfere no Tailwind) */
+.btn {
+  background: #f9c445;
+  color: #111;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: #ffdd66;
+}
