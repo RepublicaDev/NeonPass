@@ -2,6 +2,7 @@ import express from "express";
 import cors from "cors";
 import eventRoutes from "./routes/eventRoutes.js";
 import ticketRoutes from "./routes/ticketRoutes.js";
+import authRoutes from "./routes/authRoutes.js";
 
 const app = express();
 

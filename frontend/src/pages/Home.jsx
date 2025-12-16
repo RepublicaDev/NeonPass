@@ -1,19 +1,21 @@
-import React from "react";
 import NeonButton from "../components/NeonButton";
 import TicketCard from "../components/TicketCard";
 
 export default function Home() {
   return (
-    <div>
-      <section style={{ textAlign: "center", padding: "90px 20px 40px" }}>
-        <h1 style={{ fontSize: 48, fontWeight: 900, color: "white", marginBottom: 8 }}>
-          SHOWDWE MUSIC FESTIVAL
-        </h1>
-        <p style={{ color: "#cfc9d8", marginBottom: 22 }}>5–6 Junho 2030 • Warner & Spencer Stadium</p>
+    <>
+      {/* HERO */}
+      <section style={styles.hero}>
+        <h1 style={styles.title}>NeonPass Music Festival</h1>
+        <p style={styles.subtitle}>
+          5–6 Junho 2030 • Warner & Spencer Stadium
+        </p>
+
         <NeonButton>Ver Ingressos</NeonButton>
       </section>
 
-      <section style={{ maxWidth: 1100, margin: "40px auto" }}>
+      {/* TICKETS */}
+      <section style={styles.tickets}>
         <TicketCard
           title="1-Day Pass"
           type="Early Entry"
@@ -32,6 +34,32 @@ export default function Home() {
           variant="horizontal"
         />
       </section>
-    </div>
+    </>
   );
 }
+
+const styles = {
+  hero: {
+    textAlign: "center",
+    padding: "90px 20px 40px",
+  },
+
+  title: {
+    fontSize: 48,
+    fontWeight: 900,
+    color: "white",
+    marginBottom: 8,
+  },
+
+  subtitle: {
+    color: "#cfc9d8",
+    marginBottom: 22,
+  },
+
+  tickets: {
+    maxWidth: 1100,
+    margin: "40px auto",
+    display: "grid",
+    gap: 24,
+  },
+};

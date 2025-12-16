@@ -1,4 +1,3 @@
-import React from "react";
 import Button from "../components/Button";
 
 export default function Login() {
@@ -22,37 +21,37 @@ export default function Login() {
 
 const styles = {
   container: {
-    maxWidth: "400px",
+    maxWidth: 400,
     margin: "80px auto",
     textAlign: "center",
   },
 
   title: {
-    fontSize: "42px",
+    fontSize: 42,
     fontWeight: 800,
-    marginBottom: "30px",
+    marginBottom: 30,
   },
 
   card: {
     background: "rgba(255,255,255,0.05)",
-    padding: "30px",
-    borderRadius: "14px",
+    padding: 30,
+    borderRadius: 14,
     border: "1px solid rgba(255,255,255,0.1)",
     backdropFilter: "blur(10px)",
   },
 
   input: {
     width: "100%",
-    padding: "12px",
-    marginBottom: "15px",
+    padding: 12,
+    marginBottom: 15,
     border: "none",
-    borderRadius: "8px",
+    borderRadius: 8,
     background: "rgba(255,255,255,0.1)",
     color: "#fff",
   },
 
   registerText: {
-    marginTop: "20px",
+    marginTop: 20,
     opacity: 0.8,
   },
 

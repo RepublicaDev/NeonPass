@@ -1,14 +1,23 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import SearchBar from "./SearchBar";
 
 export default function Header() {
   return (
     <header style={styles.header}>
-      <h1 style={styles.logo}>Ticket<span style={styles.glow}>Dourado</span></h1>
+      <div style={styles.left}>
+        <Link to="/" style={styles.brand}>
+          <span style={styles.logoText}>Neon</span><span style={styles.logoAccent}>Pass</span>
+        </Link>
+      </div>
+
+      <div style={styles.center}>
+        <SearchBar />
+      </div>
 
       <nav style={styles.nav}>
-        <Link to="/" style={styles.link}>Home</Link>
         <Link to="/tickets" style={styles.link}>Ingressos</Link>
+        <Link to="/register" style={styles.link}>Cadastro</Link>
         <Link to="/login" style={styles.link}>Login</Link>
       </nav>
     </header>
@@ -16,34 +25,12 @@ export default function Header() {
 }
 
 const styles = {
-  header: {
-    padding: "20px 40px",
-    display: "flex",
-    justifyContent: "space-between",
-    alignItems: "center",
-    position: "relative",
-    zIndex: 2,
-  },
-
-  logo: {
-    fontSize: "32px",
-    fontWeight: 900,
-    letterSpacing: "-1px",
-  },
-
-  glow: {
-    color: "var(--color-accent)",
-  },
-
-  nav: {
-    display: "flex",
-    gap: "20px",
-  },
-
-  link: {
-    color: "#fff",
-    textDecoration: "none",
-    fontSize: "18px",
-    transition: "0.2s",
-  }
+  header: { display: "flex", alignItems: "center", justifyContent: "space-between", padding: "14px 24px", zIndex: 3 },
+  left: { display: "flex", alignItems: "center" },
+  brand: { textDecoration: "none" },
+  logoText: { fontSize: 22, fontWeight: 800, color: "#fff" },
+  logoAccent: { fontSize: 22, fontWeight: 900, color: "var(--neon-pink)", marginLeft: 6 },
+  center: { flex: 1, display: "flex", justifyContent: "center" },
+  nav: { display: "flex", gap: 18 },
+  link: { color: "#fff", textDecoration: "none", fontWeight: 600 }
 };

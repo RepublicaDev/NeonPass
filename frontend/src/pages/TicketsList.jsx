@@ -1,38 +1,37 @@
-import React from "react";
-import Layout from "../components/Layout";
-
-
-import { useEffect, useState } from "react";
+// src/pages/TicketsList.jsx
+import React, { useEffect, useState } from "react";
 import { getEvents } from "../api";
 
 export default function TicketsList() {
   const [events, setEvents] = useState([]);
 
-  useEffect(() => { 
+  useEffect(() => {
     getEvents().then(setEvents).catch(console.error);
   }, []);
 
   return (
-    <Layout>
-      <h1 className="text-4xl font-bold mb-6 text-gold">Ingressos Disponíveis</h1>
+    <div>
+      <h1 style={{ fontSize: 36, fontWeight: 800, marginBottom: 24 }}>
+        Ingressos Disponíveis
+      </h1>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+      <div style={{ display: "grid", gap: 20 }}>
         {events.map((ev) => (
           <div
             key={ev.id}
-            className="bg-darkLight border border-gold/30 rounded-lg shadow-gold p-5"
+            style={{
+              background: "rgba(255,255,255,0.06)",
+              padding: 20,
+              borderRadius: 14,
+              border: "1px solid rgba(255,255,255,0.15)",
+            }}
           >
-            <h2 className="text-2xl font-bold mb-2 text-gold">{ev.title}</h2>
-            <p className="text-goldLight mb-4">{ev.description}</p>
-            <a
-              href={`/ticket/${ev.id}`}
-              className="bg-gold text-dark px-4 py-2 rounded hover:bg-goldDark font-bold"
-            >
-              Comprar ingresso
-            </a>
+            <h2>{ev.title}</h2>
+            <p>{ev.description}</p>
+            <a href={`/tickets/${ev.id}`}>Comprar ingresso</a>
           </div>
         ))}
       </div>
-    </Layout>
+    </div>
   );
 }

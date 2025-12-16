@@ -30,3 +30,11 @@ export async function createTicket(ticketData) {
 
   return response.json();
 }
+export async function register(userData) {
+  const res = await fetch(`${API_URL}/auth/register`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(userData)
+  });
+  return res.json();
+}
