@@ -6,9 +6,9 @@ export default function Home() {
     <>
       {/* HERO */}
       <section style={styles.hero}>
-        <h1 style={styles.title}>NeonPass Music Festival</h1>
+        <h1 style={styles.title}>NeonPass Festival — Emy & República</h1>
         <p style={styles.subtitle}>
-          5–6 Junho 2030 • Warner & Spencer Stadium
+          5 e 6 de Junho de 2026 • Arena República
         </p>
 
         <NeonButton>Ver Ingressos</NeonButton>
@@ -17,20 +17,29 @@ export default function Home() {
       {/* TICKETS */}
       <section style={styles.tickets}>
         <TicketCard
-          title="1-Day Pass"
-          type="Early Entry"
+          title="Noite Disco"
+          type="Entrada Antecipada"
           date="05.06.2030"
-          location="Warner & Spencer"
-          price="R$ 199,00"
+          location="Arena República"
+          price="R$ 30,00"
           variant="horizontal"
         />
 
         <TicketCard
-          title="1-Day Pass"
-          type="Regular"
+          title="Festival da República"
+          type="Entrada Regular"
           date="06.06.2030"
-          location="Warner & Spencer"
-          price="R$ 149,00"
+          location="Arena República"
+          price="R$ 20,00"
+          variant="horizontal"
+        />
+
+        <TicketCard
+          title="Show do Kaya'na'Gandaia"
+          type="Entrada Regular"
+          date="06.06.2030"
+          location="Arena República"
+          price="R$ 20,00"
           variant="horizontal"
         />
       </section>
